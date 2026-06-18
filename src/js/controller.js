@@ -156,6 +156,7 @@ const init = function () {
   searchView.addHandelerSearch(controlSearchResults);
   paginationView.addHandlerClick(controlPagination);
   addRecipeView.addHandlerUpload(controlAddRecipe);
+  console.log('yyh');
   // controlServings();
 };
 init();
